@@ -5,7 +5,6 @@ pragma solidity ^0.8.0;
 /// @author: manifold.xyz
 
 import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
-import "./extensions/IERC721CreatorExtensionBurnable.sol";
 
 import "manifoldxyz-libraries-solidity/contracts/access/AdminControl.sol";
 import "./core/ERC721CreatorCore.sol";
